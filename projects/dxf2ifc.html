@@ -41,18 +41,15 @@
   }
   .flow-row {
     display: flex;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     gap: 0.3rem;
     align-items: center;
     margin: 1rem 0;
-    overflow-x: auto;
-    padding-bottom: 2px;
   }
   .flow-unit {
     display: flex;
     align-items: center;
     gap: 0.3rem;
-    flex-shrink: 0;
   }
   .flow-step {
     background: rgba(255,255,255,0.04);
@@ -63,10 +60,9 @@
     font-size: 0.72rem;
     color: var(--text-dim);
     white-space: nowrap;
-    flex-shrink: 0;
   }
   .flow-step.hl { border-color: rgba(0,230,230,0.3); color: var(--cyan); }
-  .flow-arrow { color: rgba(255,255,255,0.2); font-size: 0.75rem; flex-shrink: 0; }
+  .flow-arrow { color: rgba(255,255,255,0.2); font-size: 0.75rem; }
   .output-list {
     list-style: none; padding: 0; margin: 0.75rem 0;
     display: flex; flex-direction: column; gap: 0.5rem;
