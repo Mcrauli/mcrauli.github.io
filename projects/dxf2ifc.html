@@ -41,24 +41,28 @@
   }
   .flow-row {
     display: flex;
-    flex-wrap: nowrap;
-    gap: 0.4rem;
+    flex-wrap: wrap;
+    gap: 0.35rem;
     align-items: center;
     margin: 1rem 0;
-    overflow-x: auto;
+  }
+  .flow-unit {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
   }
   .flow-step {
     background: rgba(255,255,255,0.04);
     border: 1px solid rgba(255,255,255,0.08);
     border-radius: 4px;
-    padding: 0.3rem 0.7rem;
+    padding: 0.25rem 0.55rem;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.78rem;
+    font-size: 0.74rem;
     color: var(--text-dim);
     white-space: nowrap;
   }
   .flow-step.hl { border-color: rgba(0,230,230,0.3); color: var(--cyan); }
-  .flow-arrow { color: rgba(255,255,255,0.2); font-size: 0.85rem; }
+  .flow-arrow { color: rgba(255,255,255,0.2); font-size: 0.8rem; }
   .output-list {
     list-style: none; padding: 0; margin: 0.75rem 0;
     display: flex; flex-direction: column; gap: 0.5rem;
@@ -131,16 +135,11 @@
     <h2>Miten se toimii</h2>
 
     <div class="flow-row">
-      <span class="flow-step hl">DXF / DWG</span>
-      <span class="flow-arrow">→</span>
-      <span class="flow-step">luku (ezdxf)</span>
-      <span class="flow-arrow">→</span>
-      <span class="flow-step">layer-tunnistus</span>
-      <span class="flow-arrow">→</span>
-      <span class="flow-step">IFC-tyyppi mappaus</span>
-      <span class="flow-arrow">→</span>
-      <span class="flow-step">geometria</span>
-      <span class="flow-arrow">→</span>
+      <span class="flow-unit"><span class="flow-step hl">DXF / DWG</span><span class="flow-arrow">→</span></span>
+      <span class="flow-unit"><span class="flow-step">luku (ezdxf)</span><span class="flow-arrow">→</span></span>
+      <span class="flow-unit"><span class="flow-step">layer-tunnistus</span><span class="flow-arrow">→</span></span>
+      <span class="flow-unit"><span class="flow-step">IFC-tyyppi mappaus</span><span class="flow-arrow">→</span></span>
+      <span class="flow-unit"><span class="flow-step">geometria</span><span class="flow-arrow">→</span></span>
       <span class="flow-step hl">IFC4</span>
     </div>
 
